@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 
 import Navbar from './components/Navbar';
 import Search from './components/Search';
@@ -47,6 +48,7 @@ function App() {
           <Navbar />
           <AnimatedRoutes />
         </Router>
+        <Analytics />
       </div>
     </DarkModeProvider>
   );
